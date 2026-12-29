@@ -1,0 +1,18 @@
+
+1. Prvni vypocet vstupu Vektory_17_00.xml (nulta iterace)
+
+   Na zacatek doplneny vsechny body z Cisla_Free.txt jako free.
+
+   gama-g3 Vektory_17_00.xml Vektory_17_00.txt
+
+2. Spojeni vstupy a vysledku vyrovnani z kroku 1,
+
+   gama-g3-iter Vektory_17_00.xml Vektory_17_00.txt  Vektory_17_01.xml
+
+3. Vyrovnani prvni iterace
+
+   gama-g3  Vektory_17_01.xml Vektory_17_01.txt
+
+   Poznamka: free a constr body jsou ve vysledcich vyrovnani razeny
+             podle cisel bodu a ne jejich typu.
+
